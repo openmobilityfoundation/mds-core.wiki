@@ -22,6 +22,6 @@ _mds-core_ is being managed by the [City Services Working Group](https://github.
 
 ## Access to MDS Feed
 
-Note that in order to test _mds-core_, you will need access to an MDS feed from a provider.  Cities, third-party vendors, and providers will have this access. Make sure your testing environment is sandboxed and secured appropriately. There is currently no MDS simulator that could generate fake MDS data, though it may be developed by someone in the future. 
+Note that in order to test _mds-core_, you will need access to an MDS feed from a provider.  Cities, third-party vendors, and providers will have this access. Make sure your testing environment is sandboxed and secured appropriately. There is currently no publicly available MDS simulator that could generate fake MDS data, though it may be developed by someone in the future. 
 
 
