@@ -2,7 +2,7 @@
 
 ## Intro
 
-_mds-core_ is a reference implementation of MDS that is available for you to deploy and test in preparation of the 0.2.0 release. We are looking for OMF community feedback and suggestions. The release work is being done by Lacuna Tech, is in the final stages of development, and is being used by LADOT.  It is being contributed to the Open Mobility Foundation for cities, providers, third-parties, and researchers to use. 
+_mds-core_ is a reference implementation of MDS that is available for you to deploy and test in preparation of its 0.2.0 release. We are looking for OMF community feedback and suggestions. The release work is being done by Lacuna Tech, is in the final stages of development, and is being used by LADOT.  It is being contributed to the Open Mobility Foundation upon release for cities, providers, third-parties, and researchers to use. 
 
 ## How to Help
 
@@ -22,6 +22,6 @@ _mds-core_ is being managed by the [City Services Working Group](https://github.
 
 ## Access to MDS Feed
 
-Note that in order to test mds-core, you will need access to an MDS feed from a provider.  Cities, third-party vendors, and providers will have this access. Make sure your testing environment is sandboxed and secured appropriately. There is currently no MDS simulator that could generate fake MDS data, though it may be developed by someone in the future. 
+Note that in order to test _mds-core_, you will need access to an MDS feed from a provider.  Cities, third-party vendors, and providers will have this access. Make sure your testing environment is sandboxed and secured appropriately. There is currently no MDS simulator that could generate fake MDS data, though it may be developed by someone in the future. 
 
 
