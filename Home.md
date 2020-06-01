@@ -1,12 +1,31 @@
-**DRAFT**
+## Introduction
 
-## Intro
+The _mds-core_ repo contains a deployable reference implementation for working with MDS data. It is a beta release meant for testing by cities and other entities to gather feedback and improve the product.  We are looking for OMF community feedback and suggestions.
 
-_mds-core_ is a reference implementation of MDS that is available for you to deploy and test in preparation of its 0.2.0 release. We are looking for OMF community feedback and suggestions. The release work is being done by Lacuna Tech, is in the final stages of development, and is being used by LADOT.  It is being contributed to the Open Mobility Foundation upon release for cities, providers, third-parties, and researchers to use. 
+_mds-core_ is... 
+- a reference MDS implementation usable by cities 
+- on-ramp for developers joining MDS ecosystem 
+- a tool for validating software implementations and data 
+
+_mds-core_ is not... 
+- the only implementation of MDS 
+- where the specification is officially defined
+- a place to define local policies or performance metrics 
+- a cloud service that will be operated by the OMF 
+
+## V0.1 RELEASE GOALS
+
+- Starting point for community-driven development
+- Documented to be fully accessible to developers and users (functionality,
+architecture, deployment, getting started)
+- Official OMF deliverable to be approved by Working Group, Technology
+Council, and Board of Directors
+- Stable code/modules are clearly delineated from those that are still
+experimental or evolving
 
 ## How to Help
 
-Review the [latest code](https://github.com/lacuna-tech/mds-core) and [deploy the solution](https://github.com/lacuna-tech/mds-core#installation) in your preferred environment.  Your feedback will be used to finish development.
+Review the [latest code](https://github.com/openmobilityfoundation/mds-core) and [deploy the solution](https://github.com/openmobilityfoundation/mds-core#installation) in your preferred environment.  Your feedback will be used to finish development.
 
 ### Issues
 
@@ -20,8 +39,41 @@ You can also make [inline comments](https://help.github.com/en/github/collaborat
 
 _mds-core_ is being managed by the [City Services Working Group](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-City-Services-Working-Group#mds-core-project).  Updates will be posted in the Google Group, and be discussed on the [scheduled meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-meetings) per the [OMF Calendar](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-public-calendar). 
 
-## Access to MDS Feed
+## Documents and Presentations
 
-Note that in order to test _mds-core_, you will need access to an MDS feed from a provider.  Cities, third-party vendors, and providers will have this access. Make sure your testing environment is sandboxed and secured appropriately. There is currently no publicly available MDS simulator that could generate fake MDS data, though it may be developed by someone in the future. 
+April 2020 Working Group Presentation
+- [Slideshow](https://drive.google.com/a/openmobilityfoundation.org/file/d/1NUr68DsI1FTtsNKBAuOfXLZl7-CSpOiT/view?usp=sharing)
+- [Web Recording](https://us02web.zoom.us/rec/share/tJJYCKi3qTxIBYn_wUzidKIgB6jieaa80XAa_KEJzhxnOqNgBAfDwCOsgML5FoOf) Password: 7I!6j#E1
+
+## How Do I Use MDS-Core?
+
+You can deploy it yourself:
+
+  - Stand up in cloud (currently AWS fully supported, Azure in alpha)
+  - Pick a JWT authentication service e.g. auth0
+  - Send credentials and URLs to providers
+  - Analyze data
+    - commercial tooling
+    - FOSS tooling
+    - hand-rolled analysis
+
+You could also hire consultants to assist, or hosting firm, to to do all the items above.
+
+## Technical: Stack Choices
+
+- Language: Typescript
+- Database: Postgres
+- Cache: Redis
+- Identity: JWT
+- Containers: Kubernetes
+- Messaging: NATS (optional)
+- Streaming: Kafka (optional)
+
+Alternate implementations are welcome, e.g. a mongo
+version of the data store
+
+## Access to an MDS Feed
+
+Note that in order to test _mds-core_, you will need access to an MDS feed from a provider.  Cities, third-party vendors, and providers will have this access. Make sure your testing environment is sandboxed and secured appropriately. There is currently no publicly available MDS simulator that could generate fake MDS data, though it may be developed by someone in the future.   The City of Santa Monica also has an [open source data processing tool](https://github.com/cityofsantamonica/mds-provider) that can generate some mock MDS data.
 
 
