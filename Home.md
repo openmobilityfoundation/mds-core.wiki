@@ -59,6 +59,12 @@ You can deploy it yourself:
 
 You could also hire consultants to assist, or hosting firm, to to do all the items above.
 
+![All the parts](https://i.imgur.com/YTR6oQo.png)
+
+But you can choose to use only some combination of these things.  `mds-core` is built to be modular.
+
+![Combination of parts](https://i.imgur.com/VG83RrW.png)
+
 ## Technical: Stack Choices
 
 - Language: Typescript
@@ -69,11 +75,20 @@ You could also hire consultants to assist, or hosting firm, to to do all the ite
 - Messaging: NATS (optional)
 - Streaming: Kafka (optional)
 
-Alternate implementations are welcome, e.g. a mongo
-version of the data store
+Alternate implementations are welcome, e.g. a mongo version of the data store.
+
+![Containers Diagram](https://i.imgur.com/5orTsrh.png)
+
+The infrastructure is also built to be scalable.
+
+![Scalable](https://i.imgur.com/k9QCpu7.png)
 
 ## Access to an MDS Feed
 
 Note that in order to test `mds-core`, you will need access to an MDS feed from a provider.  Cities, third-party vendors, and providers will have this access. Make sure your testing environment is sandboxed and secured appropriately. There is currently no publicly available MDS simulator that could generate fake MDS data, though it may be developed by someone in the future.   The City of Santa Monica also has an [open source data processing tool](https://github.com/cityofsantamonica/mds-provider) that can generate some mock MDS data.
+
+You will still need to authenticate with `mds-core` to get access to the data.  Provider MDS data is fed into `mds-core` securely.
+
+![Authentication](https://i.imgur.com/ufc7sJF.png)
 
 
