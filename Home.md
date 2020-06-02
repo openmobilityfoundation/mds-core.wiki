@@ -1,19 +1,19 @@
 ## Introduction
 
-The _mds-core_ repo contains a deployable reference implementation for working with MDS data. It is a beta release meant for testing by cities and other entities to gather feedback and improve the product.  We are looking for OMF community feedback and suggestions.
+The `mds-core` repo contains a deployable reference implementation for working with MDS data. It is a beta release meant for testing by cities and other entities to gather feedback and improve the product.  We are looking for OMF community feedback and suggestions.
 
-_mds-core_ is... 
+`mds-core` is... 
 - a reference MDS implementation usable by cities 
 - on-ramp for developers joining MDS ecosystem 
 - a tool for validating software implementations and data 
 
-_mds-core_ is not... 
+`mds-core` is not... 
 - the only implementation of MDS 
 - where the specification is officially defined
 - a place to define local policies or performance metrics 
 - a cloud service that will be operated by the OMF 
 
-## V0.1 RELEASE GOALS
+## V0.1 Release Goals
 
 - Starting point for community-driven development
 - Documented to be fully accessible to developers and users (functionality,
@@ -37,7 +37,7 @@ You can also make [inline comments](https://help.github.com/en/github/collaborat
 
 ### Meetings and Conversations
 
-_mds-core_ is being managed by the [City Services Working Group](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-City-Services-Working-Group#mds-core-project).  Updates will be posted in the Google Group, and be discussed on the [scheduled meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-meetings) per the [OMF Calendar](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-public-calendar). 
+`mds-core` is being managed by the [City Services Working Group](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-City-Services-Working-Group#mds-core-project).  Updates will be posted in the Google Group, and be discussed on the [scheduled meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-meetings) per the [OMF Calendar](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-public-calendar). 
 
 ## Documents and Presentations
 
@@ -45,7 +45,7 @@ April 2020 Working Group Presentation
 - [Slideshow](https://drive.google.com/a/openmobilityfoundation.org/file/d/1NUr68DsI1FTtsNKBAuOfXLZl7-CSpOiT/view?usp=sharing)
 - [Web Recording](https://us02web.zoom.us/rec/share/tJJYCKi3qTxIBYn_wUzidKIgB6jieaa80XAa_KEJzhxnOqNgBAfDwCOsgML5FoOf) Password: 7I!6j#E1
 
-## How Do I Use MDS-Core?
+## How Do I Use `mds-core`?
 
 You can deploy it yourself:
 
@@ -74,6 +74,6 @@ version of the data store
 
 ## Access to an MDS Feed
 
-Note that in order to test _mds-core_, you will need access to an MDS feed from a provider.  Cities, third-party vendors, and providers will have this access. Make sure your testing environment is sandboxed and secured appropriately. There is currently no publicly available MDS simulator that could generate fake MDS data, though it may be developed by someone in the future.   The City of Santa Monica also has an [open source data processing tool](https://github.com/cityofsantamonica/mds-provider) that can generate some mock MDS data.
+Note that in order to test `mds-core`, you will need access to an MDS feed from a provider.  Cities, third-party vendors, and providers will have this access. Make sure your testing environment is sandboxed and secured appropriately. There is currently no publicly available MDS simulator that could generate fake MDS data, though it may be developed by someone in the future.   The City of Santa Monica also has an [open source data processing tool](https://github.com/cityofsantamonica/mds-provider) that can generate some mock MDS data.
 
 
