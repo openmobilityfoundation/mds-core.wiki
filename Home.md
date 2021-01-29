@@ -23,6 +23,8 @@ Council, and Board of Directors
 - Stable code/modules are clearly delineated from those that are still
 experimental or evolving
 
+Note a more up-to-date version of this sponsored by LADOT is [available here](https://github.com/lacuna-tech/mds-core).
+
 ## How to Help
 
 Review the [latest code](https://github.com/openmobilityfoundation/mds-core) and [deploy the solution](https://github.com/openmobilityfoundation/mds-core#installation) in your preferred environment.  Your feedback will be used to finish development.
