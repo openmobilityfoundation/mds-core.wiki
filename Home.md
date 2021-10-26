@@ -23,7 +23,7 @@ Council, and Board of Directors
 - Stable code/modules are clearly delineated from those that are still
 experimental or evolving
 
-Note a more up-to-date version of this sponsored by LADOT is [available here](https://github.com/lacuna-tech/mds-core).
+This version of `mds-core` on the OMF repo is built to work with MDS 0.4.0. A more up-to-date version of this sponsored by LADOT is [available here](https://github.com/lacuna-tech/mds-core) and is being updated continuously to support newer MDS versions.
 
 ## How to Help
 
